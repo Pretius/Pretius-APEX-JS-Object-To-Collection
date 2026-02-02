@@ -4,7 +4,7 @@ var pretiusJsObjectToCollection = (function () {
         var da = pThis;
         var objVar = da.action.attribute01;
         var isObj;
-        var lshowSpinner = 'Y';
+        var lshowSpinner = da.action.attribute04;
 
         // https://stackoverflow.com/a/18082175
         function evil(fn) {
@@ -13,7 +13,13 @@ var pretiusJsObjectToCollection = (function () {
 
         // spinner
         var spinner;
-        if (lshowSpinner == 'Y') spinner = apex.util.showSpinner(da.triggeringElement);
+        if (lshowSpinner == 'Y') {
+            try {
+                spinner = apex.util.showSpinner(da.triggeringElement);
+            } catch (error) {
+                spinner = apex.util.showSpinner();
+            }
+        }
 
         function finalize(shouldStop) {
             if (spinner) spinner.remove();

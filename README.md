@@ -460,9 +460,19 @@ Compatible with all browsers supported by Oracle APEX.
 
 ## About
 
-**Version:** 24.2.1  
+**Version:** 24.2.2  
 **Author:** Pretius  
 **GitHub:** [https://github.com/pretius/Pretius-APEX-JS-Object-To-Collection](https://github.com/pretius/Pretius-APEX-JS-Object-To-Collection)
+
+
+## Version History
+- 24.2.2 (February 2026)
+
+  - Fix for Spinner
+- 24.2.1 (February 2026)
+  - Initial Version
+
+Initial Version
 
 ## License
 

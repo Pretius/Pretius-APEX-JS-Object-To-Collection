@@ -28,6 +28,7 @@ as
         l_result.attribute_01 := p_dynamic_action.attribute_01;
         l_result.attribute_02 := p_dynamic_action.attribute_02;
         l_result.attribute_03 := p_dynamic_action.attribute_03;
+        l_result.attribute_04 := p_dynamic_action.attribute_04;
 
         -- Result
         l_result.ajax_identifier := apex_plugin.get_ajax_identifier;  
